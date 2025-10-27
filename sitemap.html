@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Earth Nest - Visual Sitemap (No JS)</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<style>
+   
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #e8f5e8, #d4f4d4);
+      min-height: 100vh;
+      color: #2d5016;
+    }
+
+    
+
+    .profile-btn {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .sitemap-container {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .page-title {
+      font-size: 2.5rem;
+      margin-bottom: 50px;
+    }
+
+    .node {
+      display: inline-block;
+      background: #ffffff;
+      border: 2px solid #4caf50;
+      border-radius: 10px;
+      padding: 10px 20px;
+      margin: 10px;
+      color: #2d5016;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s;
+      position: relative;
+    }
+
+    .node:hover {
+      background: #4caf50;
+      color: white;
+    }
+
+    .primary {
+      background: #4caf50;
+      color: white;
+    }
+
+    .level {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 30px 0;
+    }
+
+    .branches {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 40px;
+      gap: 40px;
+      flex-wrap: wrap;
+      position: relative;
+    }
+
+    .branch {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      position: relative;
+    }
+
+    .line {
+      width: 4px;
+      height: 40px;
+      background: linear-gradient(#4caf50, #66bb6a);
+      margin: 0 auto;
+    }
+
+    .arrow {
+      width: 2px;
+      height: 30px;
+      background: #4caf50;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .arrow::after {
+      content: "";
+      position: absolute;
+      top: 30px;
+      left: -5px;
+      width: 0;
+      height: 0;
+      border-left: 6px solid transparent;
+      border-right: 6px solid transparent;
+      border-top: 10px solid #4caf50;
+    }
+ 
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+</style>
+<body>
+ <!-- Header Section -->
+    <header class="header-section">
+      <nav class="navbar">
+        <div class="navbar-logo">
+          <a href="home.html"><img src="images/logo.png" alt="EarthNest Logo" /></a>
+        </div>
+        <div class="navbar-menu">
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="table.html">Table</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="sitemap.html" class="active">Sitemap</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li>
+              <a href="profile.html" class="profile-btn">
+                <i class="ri-user-fill"></i>Register
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+  <div class="sitemap-container">
+    <h1 class="page-title">Website Sitemap</h1>
+
+    <div class="level">
+      <a href="splash.html" class="node primary">Splash Screen</a>
+    </div>
+    <div class="arrow"></div>
+    <div class="level">
+      <a href="index.html" class="node primary">Home Page</a>
+    </div>
+    <div class="arrow"></div>
+    <div class="level">
+      <a href="pageEditor_ST4.html" class="node">Page Editor</a>
+      <a href="table.html" class="node">Table</a>
+      <a href="profile.html" class="node">User Profile</a>
+      <a href="volunteer.html" class="node">Volunteer</a>
+      <a href="feedback.html" class="node">Feedback</a>
+      <a href="team.html" class="node">Team</a>
+      <a href="content_ST4.html" class="node">Content Page</a>
+      <a href="validation_ST4.html" class="node">Validation Page</a>
+    </div>
+
+    <div class="branches">
+      <div class="branch">
+        <div class="arrow"></div>
+        <h3>Page Editor - Students</h3>
+        <a href="pageEditor_ST1.html" class="node">Student 1</a>
+        <a href="pageEditor_ST2.html" class="node">Student 2</a>
+        <a href="pageEditor_ST3.html" class="node">Student 3</a>
+        <a href="pageEditor_ST4.html" class="node">Student 4</a>
+      </div>
+      <div class="branch">
+        <div class="arrow"></div>
+        <h3>Content Page - Students</h3>
+        <a href="content_ST1.html" class="node">Student 1</a>
+        <a href="content_ST2.html" class="node">Student 2</a>
+        <a href="content_ST3.html" class="node">Student 3</a>
+        <a href="content_ST4.html" class="node">Student 4</a>
+      </div>
+      <div class="branch">
+        <div class="arrow"></div>
+        <h3>Validation Page - Students</h3>
+        <a href="validation_ST1.html" class="node">Student 1</a>
+        <a href="validation_ST2.html" class="node">Student 2</a>
+        <a href="validation_ST3.html" class="node">Student 3</a>
+        <a href="validation_ST4.html" class="node">Student 4</a>
+      </div>
+    </div>
+  </div>
+
+   <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <h4 class="footer-title">EarthNest - Life on Land</h4>
+        <p class="footer-description">
+          EarthNest is a global non-profit conservation organization working
+          towards UN Sustainable Development Goal 15 - Life on Land. We want to
+          stop biodiversity loss, restore degraded ecosystems and promote better
+          land use practices together with communities around the world. We seek
+          to stop and reverse biodiversity loss, to protect terrestrial species
+          and their habitats through community engagement, science, and working
+          with the people. Our vision is where Earth is a flourishing sanctuary
+          for all land dwelling species to thrive in harmony with humanity.
+        </p>
+
+        <div class="footer-links">
+          <a href="content_ST1.html" class="footer-link"
+            >Forest Ecosystems & Biodiversity
+          </a>
+          <a href="content_ST2.html.html" class="footer-link"
+            >Wildlife Conservation</a
+          >
+          <a href="content_ST3.html" class="footer-link"
+            >Sustainable Land Use</a
+          >
+          <a href="content_ST4.html" class="footer-link"
+            >Climate Change & Ecosystems</a
+          >
+          <a href="pageEditor_ST4.html" class="footer-link">Page Editor</a>
+        </div>
+
+        <div class="social-icons">
+          <a href="https://web.facebook.com/profile.php?id=61577855264131"><i class="ri-facebook-circle-fill"></i></a>
+          <a href="https://www.instagram.com/earthnest_2025/"><i class="ri-instagram-fill"></i></a>
+          <a href="https://x.com/EarthNest298412"><i class="ri-twitter-x-line"></i></a>
+          <a href="https://www.linkedin.com/in/earth-nest-291678373/ "><i class="ri-linkedin-box-fill"></i></a>
+          <a href="mailto:earthnest2025@gmail.com "><i class="ri-mail-fill"></i></a>
+        </div>
+
+        <p class="footer-copyright">
+          © 2025 EarthNest. All rights reserved. | UN SDG 15: Life on Land
+          Conservation Initiative
+        </p>
+      </div>
+    </footer>
+</body>
+</html>

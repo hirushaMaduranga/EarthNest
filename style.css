@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");/* Header */
+     .navbar {
+  display: flex;
+  padding: 1% 5%;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #303030;
+}
+
+.navbar-menu ul li a.active {
+  color: #2ecc71;
+}
+.navbar-logo img {
+  width: 250px;
+}
+.navbar-menu ul li a.active {
+  color: #2ecc71;
+}
+
+.navbar-menu ul {
+  list-style: none;
+}
+
+.navbar-menu ul li {
+  display: inline-block;
+  padding: 8px 12px;
+  position: relative;
+}
+
+.navbar-menu ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar-menu ul li a::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background-color: #2ecc71;
+  display: block;
+  margin: auto;
+  transition: width 0.5s;
+}
+
+.navbar-menu ul li:hover a::after {
+  width: 100%;
+}
+
+.navbar-menu ul li:hover a {
+  color: #2ecc71;
+}
+
+.profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.profile-btn i {
+  font-size: 18px;
+}
+/* Footer */
+.footer {
+  width: 100%;
+  background-color: #303030;
+  color: #ffffff;
+  text-align: center;
+  padding: 50px 0;
+}
+.footer .footer-links a.active {
+  background-color: #2ecc71;
+  color: #000;
+  border-color: #2ecc71;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-title {
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-size: 24px;
+  color: #2ecc71;
+}
+
+.footer-description {
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.footer-link {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border: 2px solid #2ecc71;
+  border-radius: 25px;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.footer-link:hover {
+  background-color: #2ecc71;
+  color: #000;
+}
+
+.social-icons {
+  margin: 30px 0;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin: 0 10px;
+  color: #2ecc71;
+  font-size: 24px;
+  transition: all 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.footer-copyright {
+  color: #ffffff;
+  font-size: 14px;
+  margin-top: 30px;
+  padding-top: 30px;
+  border-top: 1px solid #ffffff;
+}

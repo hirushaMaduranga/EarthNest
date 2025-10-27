@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Validation - Hirusha Maduranaga (Student 4)</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<style>
+  
+body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #f6fff8;
+      color: #222;
+    }
+    
+
+    header {
+      background: linear-gradient(to right, #166534, #27ae60);
+      color: #fff;
+      text-align: center;
+      line-height: 1.6;
+      position: relative;
+      overflow: hidden;
+      
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      font-weight: 300;
+    }
+   
+    main {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+      padding: 30px;
+      margin-bottom: 40px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h2 {
+      font-size: 1.6rem;
+      color: #15803d;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin: 10px 0;
+      color: #333;
+    }
+
+    .card .info {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 15px;
+      line-height: 1.6;
+    }
+
+    .card img {
+      width: 100%;
+      max-width: 900px;
+      border: 3px solid #2ecc71;
+      border-radius: 12px;
+      margin-top: 15px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    .badge {
+      display: inline-block;
+      background: #2ecc71;
+      color: white;
+      padding: 5px 15px;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: bold;
+      margin-left: 10px;
+    }
+
+    .card i {
+      color: #2ecc71;
+      margin-right: 8px;
+    }
+
+    footer {
+      text-align: center;
+      background: #166534;
+      color: white;
+      padding: 30px 20px;
+      font-size: 0.95rem;
+      margin-top: 60px;
+    }
+
+    footer a {
+      color: #90ee90;
+      text-decoration: underline;
+    }
+
+    .top-btn {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      font-size: 24px;
+      background: #2ecc71;
+      color: white;
+      border: none;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 50px;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      z-index: 999;
+    }
+
+    .top-btn:hover {
+      background: #27ae60;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .card {
+        padding: 20px;
+      }
+
+      .card h2 {
+        font-size: 1.4rem;
+      }
+    }
+    /* Footer */
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+</style>
+<body id="top">
+  <!-- Header Section -->
+    <header class="header-section">
+      <nav class="navbar">
+        <div class="navbar-logo">
+          <a href="home.html"><img src="images/logo.png" alt="EarthNest Logo" /></a>
+        </div>
+        <div class="navbar-menu">
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="table.html">Table</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="sitemap.html">SiteMap</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li>
+              <a href="profile.html" class="profile-btn">
+                <i class="ri-user-fill"></i>Register
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+  <header>
+    <h1>Validation Page</h1>
+    <p>Hirusha Maduranga – Student 4 | Profile | Sitemap | Content</p>
+  </header>
+
+  <main>
+
+    <!-- Profile.html -->
+    <div class="card">
+      <h2><i class="ri-user-line"></i> 1. profile.html <span class="badge">VALIDATED</span></h2>
+      <p class="info">
+        The User Profile page was validated using the W3C HTML5 Validator. It includes semantic tags, properly nested elements, and accessibility-compliant alt text. No errors or warnings were found.
+      </p>
+      <h3>HTML5 and CSS Validation Screenshot:</h3>
+      <img src="images/Userprof.png" /><br>
+      <img src="images/UserProfcss.png" />
+    </div>
+
+    <!-- Sitemap.html -->
+    <div class="card">
+      <h2><i class="ri-map-pin-line"></i> 2. sitemap.html <span class="badge">VALIDATED</span></h2>
+      <p class="info">
+        This page uses inline SVG to visually represent internal navigation. It was validated to ensure proper use of SVG elements and attributes. No structural issues were found, and the page is fully standards-compliant.
+      </p>
+      <h3>HTML5 and CSS Validation Screenshot:</h3>
+      <img src="images/Sitemap.png" /><br>
+      <img src="images/SiteMapcss.png" />
+    </div>
+
+    <!-- Content_ST4.html -->
+    <div class="card">
+      <h2><i class="ri-book-open-line"></i> 3. content_ST4.html <span class="badge">VALIDATED</span></h2>
+      <p class="info">
+        The content page explores a conservation-related topic with structured headings, CSS layout, and responsive design. It passed both HTML and CSS validation with no critical issues. Images include descriptive alt attributes, and styling follows modern best practices.
+      </p>
+      <h3>HTML5 & CSS3 Validation Screenshot:</h3>
+      <img src="images/Content.png" /><br>
+      <img src="images/WhatsApp Image 2025-07-07 at 06.04.48_b55b4e49.jpg" />
+    </div>
+
+  </main>
+
+ 
+  <a href="#top" class="top-btn" title="Go to Top">↑</a>
+
+      <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <h4 class="footer-title">EarthNest - Life on Land</h4>
+        <p class="footer-description">
+          EarthNest is a global non-profit conservation organization working
+          towards UN Sustainable Development Goal 15 - Life on Land. We want to
+          stop biodiversity loss, restore degraded ecosystems and promote better
+          land use practices together with communities around the world. We seek
+          to stop and reverse biodiversity loss, to protect terrestrial species
+          and their habitats through community engagement, science, and working
+          with the people. Our vision is where Earth is a flourishing sanctuary
+          for all land dwelling species to thrive in harmony with humanity.
+        </p>
+
+        <div class="footer-links">
+          <a href="content_ST1.html" class="footer-link"
+            >Forest Ecosystems & Biodiversity
+          </a>
+          <a href="content_ST2.html" class="footer-link"
+            >Wildlife Conservation</a
+          >
+          <a href="content_ST3.html" class="footer-link"
+            >Sustainable Land Use</a
+          >
+          <a href="content_ST4.html" class="footer-link"
+            >Climate Change & Ecosystems</a
+          >
+          <a href="pageEditor_ST4.html" class="footer-link">Page Editor</a>
+        </div>
+
+        <div class="social-icons">
+          <a href="https://web.facebook.com/profile.php?id=61577855264131"><i class="ri-facebook-circle-fill"></i></a>
+          <a href="https://www.instagram.com/earthnest_2025/"><i class="ri-instagram-fill"></i></a>
+          <a href="https://x.com/EarthNest298412"><i class="ri-twitter-x-line"></i></a>
+          <a href="https://www.linkedin.com/in/earth-nest-291678373/ "><i class="ri-linkedin-box-fill"></i></a>
+          <a href="mailto:earthnest2025@gmail.com "><i class="ri-mail-fill"></i></a>
+        </div>
+
+        <p class="footer-copyright">
+          © 2025 EarthNest. All rights reserved. | UN SDG 15: Life on Land
+          Conservation Initiative
+        </p>
+      </div>
+    </footer>
+</body>
+</html>

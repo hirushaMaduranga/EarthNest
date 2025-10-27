@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hirusha Maduranga - Environmental Conservation Specialist</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    
+</head>
+<style>
+      
+    * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #ffffff 0%, #f0fdf4 50%, #dcfce7 100%);
+            min-height: 100vh;
+            color: #374151;
+            line-height: 1.6;
+        }
+
+        /* Header */
+     
+        /* Main Container */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 2rem;
+        }
+
+        /* Card Styles */
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(4px);
+            border: 1px solid #bbf7d0;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .card-header {
+            padding: 1.5rem 1.5rem 0;
+        }
+
+        .card-title {
+            color: #166534;
+            font-size: 1.25rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .card-content {
+            padding: 0 1.5rem 1.5rem;
+        }
+
+        /* Left Column */
+        .left-column {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        /* Profile Card */
+        .profile-card .card-content {
+            text-align: center;
+            padding-top: 1.5rem;
+        }
+
+        .avatar-container {
+            position: relative;
+            display: inline-block;
+            margin: 0 auto 1rem;
+        }
+
+        .avatar {
+            width: 7.5rem;
+            height: 7.5rem;
+            border-radius: 50%;
+            border: 4px solid #86efac;
+            object-fit: cover;
+            cursor: pointer;
+            transition: opacity 0.3s ease;
+        }
+
+        .avatar:hover {
+            opacity: 0.8;
+        }
+
+        .avatar-upload {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            background: #16a34a;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 2rem;
+            height: 2rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.3s ease;
+        }
+
+        .avatar-upload:hover {
+            background: #15803d;
+        }
+
+        .profile-name {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #166534;
+            margin-bottom: 0.25rem;
+        }
+
+        .profile-role {
+            color: #16a34a;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            color: #6b7280;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .edit-profile-btn {
+            margin-top: 1rem;
+            padding: 0.5rem 1rem;
+            background: #16a34a;
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .edit-profile-btn:hover {
+            background: #15803d;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .form-label {
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: #15803d;
+        }
+
+        .form-input,
+        .form-textarea {
+            padding: 0.75rem;
+            border: 1px solid #bbf7d0;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: #4ade80;
+            box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.1);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-buttons {
+            display: flex;
+            gap: 0.75rem;
+            margin-top: 0.5rem;
+        }
+
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            flex: 1;
+        }
+
+        .btn-primary {
+            background: #16a34a;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #15803d;
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #15803d;
+            border: 1px solid #bbf7d0;
+        }
+
+        .btn-secondary:hover {
+            background: #f0fdf4;
+        }
+
+        .icon {
+            width: 1rem;
+            height: 1rem;
+            color: #16a34a;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal.show {
+            display: flex;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 0.75rem;
+            padding: 2rem;
+            max-width: 500px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .modal-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #166534;
+        }
+
+        .close-btn {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #6b7280;
+        }
+
+        .close-btn:hover {
+            color: #374151;
+        }
+
+        .file-input {
+            display: none;
+        }
+
+        .file-input-label {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: #16a34a;
+            color: white;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-bottom: 1rem;
+        }
+
+        .file-input-label:hover {
+            background: #15803d;
+        }
+
+        /* Right Column - keeping existing styles */
+        .right-column {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .skill-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .skill-header {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.875rem;
+        }
+
+        .skill-name {
+            font-weight: 500;
+            color: #374151;
+        }
+
+        .skill-percentage {
+            color: #16a34a;
+        }
+
+        .skill-bar {
+            width: 100%;
+            height: 0.5rem;
+            background: #e5e7eb;
+            border-radius: 0.25rem;
+            overflow: hidden;
+        }
+
+        .skill-progress {
+            height: 100%;
+            background: linear-gradient(90deg, #16a34a, #4ade80);
+            border-radius: 0.25rem;
+            transition: width 0.8s ease;
+        }
+
+        .goals-section h3 {
+            font-weight: 600;
+            color: #166534;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .goals-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .goal-item {
+            font-size: 0.875rem;
+            color: #374151;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+        }
+
+        .un-goals {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .un-goal {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            padding: 0.75rem;
+            background: #f0fdf4;
+            border-radius: 0.5rem;
+        }
+
+        .goal-badge {
+            background: #16a34a;
+            color: white;
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        .goal-content h4 {
+            font-weight: 600;
+            color: #166534;
+            margin-bottom: 0.25rem;
+        }
+
+        .goal-content p {
+            font-size: 0.875rem;
+            color: #6b7280;
+        }
+
+        .interests-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+        }
+
+        .interest-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 1rem;
+            background: #f0fdf4;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .interest-item:hover {
+            background: #dcfce7;
+            transform: translateY(-2px);
+        }
+
+        .interest-icon {
+            width: 2rem;
+            height: 2rem;
+            color: #16a34a;
+            margin-bottom: 0.5rem;
+        }
+
+        .interest-label {
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: #374151;
+            text-align: center;
+        }
+
+        .calendar {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 0.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .calendar-header {
+            padding: 0.5rem;
+            text-align: center;
+            font-weight: 600;
+            color: #166534;
+            background: #dcfce7;
+            border-radius: 0.25rem;
+        }
+
+        .calendar-day {
+            padding: 0.5rem;
+            text-align: center;
+            border-radius: 0.25rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: #f3f4f6;
+            color: #6b7280;
+        }
+
+        .calendar-day:hover {
+            background: #e5e7eb;
+        }
+
+        .calendar-day.available {
+            background: #bbf7d0;
+            color: #166534;
+        }
+
+        .calendar-day.available:hover {
+            background: #86efac;
+        }
+
+        .calendar-legend {
+            font-size: 0.875rem;
+            color: #6b7280;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .legend-color {
+            width: 1rem;
+            height: 1rem;
+            background: #bbf7d0;
+            border-radius: 0.25rem;
+        }
+
+       
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .container {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .interests-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .nav-center {
+                display: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            .interests-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-buttons {
+                flex-direction: column;
+            }
+
+            .nav-profile-info {
+                display: none;
+            }
+        }
+        /* Footer */
+.footer {
+  width: 100%;
+  background-color: #303030;
+  color: #ffffff;
+  text-align: center;
+  padding: 50px 0;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-title {
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-size: 24px;
+  color: #2ecc71;
+}
+
+.footer-description {
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.footer-link {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border: 2px solid #2ecc71;
+  border-radius: 25px;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.footer-link:hover {
+  background-color: #2ecc71;
+  color: #000;
+}
+
+.social-icons {
+  margin: 30px 0;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin: 0 10px;
+  color: #2ecc71;
+  font-size: 24px;
+  transition: all 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.footer-copyright {
+  color: #ffffff;
+  font-size: 14px;
+  margin-top: 30px;
+  padding-top: 30px;
+  border-top: 1px solid #ffffff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+</style>
+<body>
+  <!-- Header Section -->
+    <header class="header-section">
+      <nav class="navbar">
+        <div class="navbar-logo">
+          <a href="home.html"><img src="images/logo.png" alt="EarthNest Logo" /></a>
+        </div>
+        <div class="navbar-menu">
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="table.html">Table</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="sitemap.html">SiteMap</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li>
+              <a href="profile.html" class="profile-btn">
+                <i class="ri-user-fill active"></i><a href="#" class="active">Register</a>  
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <div class="container">
+        <!-- Left Column -->
+        <div class="left-column">
+            <!-- Profile Card (moved to top) -->
+            <div class="card profile-card">
+                <div class="card-header">
+                    <h2 class="card-title">
+                        <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                        </svg>
+                        My Profile
+                    </h2>
+                </div>
+                <div class="card-content">
+                    <div class="avatar-container">
+                        <img src="images/Dp.jpg" alt="Sarah Johnson" class="avatar" id="profileAvatar" onclick="openImageUpload()">
+                        <button class="avatar-upload" onclick="openImageUpload()" title="Upload new photo">
+                            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <h2 class="profile-name" id="profileName">Hirusha Maduranga</h2>
+                    <p class="profile-role" id="profileRole">Environmental Conservation Specialist</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <span id="profileLocation">Kurunegala, Sri Lanka</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <span id="profileEmail">Hirusha@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            <span id="profilePhone">+1 (94) 123-4567</span>
+                        </div>
+                    </div>
+                    <button class="edit-profile-btn" onclick="openEditProfile()">Edit Profile</button>
+                </div>
+            </div>
+
+            <!-- Contact Form (moved to bottom) -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">
+                        <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                        Contact Me
+                    </h2>
+                </div>
+                <div class="card-content">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-input" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" id="phone" class="form-input" placeholder="Enter your phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" class="form-textarea" placeholder="Tell me about your conservation project or how we can collaborate..."></textarea>
+                        </div>
+                        <div class="form-buttons">
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                            <button type="reset" class="btn btn-secondary">Reset</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column (keeping existing content) -->
+        <div class="right-column">
+            <!-- About Section -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">About Me</h2>
+                </div>
+                <div class="card-content">
+                    <p id="aboutText">Passionate environmental advocate with over 8 years of experience in wildlife conservation and ecosystem restoration. Dedicated to protecting biodiversity and promoting sustainable practices for future generations. I believe that every small action can make a significant impact on our planet's health.</p>
+                </div>
+            </div>
+
+            <!-- Skills Section -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Skills & Expertise</h2>
+                </div>
+                <div class="card-content">
+                    <div class="skills-grid">
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Wildlife Research</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Ecosystem Analysis</span>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Project Management</span>
+                                    <span class="skill-percentage">92%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 92%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Data Collection</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Environmental Education</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Conservation Planning</span>
+                                    <span class="skill-percentage">87%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 87%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="goals-section">
+                            <h3>
+                                <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+                                </svg>
+                                Goals
+                            </h3>
+                            <ul class="goals-list">
+                                <li class="goal-item">
+                                    <span>🎯</span>
+                                    <span>Restore 500 acres of degraded habitat by 2025</span>
+                                </li>
+                                <li class="goal-item">
+                                    <span>🎯</span>
+                                    <span>Train 100+ volunteers in conservation techniques</span>
+                                </li>
+                                <li class="goal-item">
+                                    <span>🎯</span>
+                                    <span>Publish research on endangered species protection</span>
+                                </li>
+                                <li class="goal-item">
+                                    <span>🎯</span>
+                                    <span>Establish 3 new wildlife corridors</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UN Goals Section -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">UN Sustainable Development Goals I Support</h2>
+                </div>
+                <div class="card-content">
+                    <div class="un-goals">
+                        <div class="un-goal">
+                            <div class="goal-badge">Goal 15</div>
+                            <div class="goal-content">
+                                <h4>Life on Land</h4>
+                                <p>Protect, restore and promote sustainable use of terrestrial ecosystems</p>
+                            </div>
+                        </div>
+                        <div class="un-goal">
+                            <div class="goal-badge">Goal 14</div>
+                            <div class="goal-content">
+                                <h4>Life Below Water</h4>
+                                <p>Conserve and sustainably use oceans, seas and marine resources</p>
+                            </div>
+                        </div>
+                        <div class="un-goal">
+                            <div class="goal-badge">Goal 13</div>
+                            <div class="goal-content">
+                                <h4>Climate Action</h4>
+                                <p>Take urgent action to combat climate change</p>
+                            </div>
+                        </div>
+                        <div class="un-goal">
+                            <div class="goal-badge">Goal 11</div>
+                            <div class="goal-content">
+                                <h4>Sustainable Cities</h4>
+                                <p>Make cities inclusive, safe, resilient and sustainable</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conservation Interests -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Conservation Interests</h2>
+                </div>
+                <div class="card-content">
+                    <div class="interests-grid">
+                        <div class="interest-item">
+                            <svg class="interest-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+                            </svg>
+                            <span class="interest-label">Tree Planting</span>
+                        </div>
+                        <div class="interest-item">
+                            <svg class="interest-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L9 7v3m-3 4h2m5-10h2a2 2 0 012 2v6a2 2 0 01-2 2h-2m-6 0h2v4a2 2 0 002 2h2a2 2 0 002-2v-4h2"/>
+                            </svg>
+                            <span class="interest-label">Wildlife Protection</span>
+                        </div>
+                        <div class="interest-item">
+                            <svg class="interest-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h1m4 0h1m-6 4h8m-5-10v20l3-3 3 3V4H8z"/>
+                            </svg>
+                            <span class="interest-label">Ocean Cleanup</span>
+                        </div>
+                        <div class="interest-item">
+                            <svg class="interest-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707"/>
+                            </svg>
+                            <span class="interest-label">Sustainable Farming</span>
+                        </div>
+                        <div class="interest-item">
+                            <svg class="interest-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                            <span class="interest-label">Renewable Energy</span>
+                        </div>
+                        <div class="interest-item">
+                            <svg class="interest-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                            </svg>
+                            <span class="interest-label">Environmental Education</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Availability Calendar -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">
+                        <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                        </svg>
+                        Volunteer Availability - January 2025
+                    </h2>
+                </div>
+                <div class="card-content">
+                    <div class="calendar">
+                        <div class="calendar-header">Sun</div>
+                        <div class="calendar-header">Mon</div>
+                        <div class="calendar-header">Tue</div>
+                        <div class="calendar-header">Wed</div>
+                        <div class="calendar-header">Thu</div>
+                        <div class="calendar-header">Fri</div>
+                        <div class="calendar-header">Sat</div>
+                        
+                        <div class="calendar-day"></div>
+                        <div class="calendar-day"></div>
+                        <div class="calendar-day"></div>
+                        <div class="calendar-day">1</div>
+                        <div class="calendar-day">2</div>
+                        <div class="calendar-day available">3</div>
+                        <div class="calendar-day available">4</div>
+                        
+                        <div class="calendar-day available">5</div>
+                        <div class="calendar-day">6</div>
+                        <div class="calendar-day">7</div>
+                        <div class="calendar-day">8</div>
+                        <div class="calendar-day">9</div>
+                        <div class="calendar-day available">10</div>
+                        <div class="calendar-day available">11</div>
+                        
+                        <div class="calendar-day available">12</div>
+                        <div class="calendar-day">13</div>
+                        <div class="calendar-day">14</div>
+                        <div class="calendar-day">15</div>
+                        <div class="calendar-day">16</div>
+                        <div class="calendar-day available">17</div>
+                        <div class="calendar-day available">18</div>
+                        
+                        <div class="calendar-day available">19</div>
+                        <div class="calendar-day">20</div>
+                        <div class="calendar-day">21</div>
+                        <div class="calendar-day">22</div>
+                        <div class="calendar-day">23</div>
+                        <div class="calendar-day available">24</div>
+                        <div class="calendar-day available">25</div>
+                        
+                        <div class="calendar-day available">26</div>
+                        <div class="calendar-day">27</div>
+                        <div class="calendar-day">28</div>
+                        <div class="calendar-day">29</div>
+                        <div class="calendar-day">30</div>
+                        <div class="calendar-day available">31</div>
+                        <div class="calendar-day"></div>
+                    </div>
+                    <div class="calendar-legend">
+                        <div class="legend-color"></div>
+                        <span>Green dates indicate availability for volunteering activities</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Profile Modal -->
+    <div class="modal" id="editProfileModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Edit Profile</h3>
+                <button class="close-btn" onclick="closeEditProfile()">&times;</button>
+            </div>
+            <form id="editProfileForm">
+                <div class="form-group">
+                    <label for="editName" class="form-label">Full Name</label>
+                    <input type="text" id="editName" class="form-input" value="Sarah Johnson">
+                </div>
+                <div class="form-group">
+                    <label for="editRole" class="form-label">Role/Title</label>
+                    <input type="text" id="editRole" class="form-input" value="Environmental Conservation Specialist">
+                </div>
+                <div class="form-group">
+                    <label for="editLocation" class="form-label">Location</label>
+                    <input type="text" id="editLocation" class="form-input" value="San Francisco, CA">
+                </div>
+                <div class="form-group">
+                    <label for="editEmail" class="form-label">Email</label>
+                    <input type="email" id="editEmail" class="form-input" value="sarah.johnson@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="editPhone" class="form-label">Phone</label>
+                    <input type="tel" id="editPhone" class="form-input" value="+1 (555) 123-4567">
+                </div>
+                <div class="form-group">
+                    <label for="editAbout" class="form-label">About Me</label>
+                    <textarea id="editAbout" class="form-textarea" rows="4">Passionate environmental advocate with over 8 years of experience in wildlife conservation and ecosystem restoration. Dedicated to protecting biodiversity and promoting sustainable practices for future generations. I believe that every small action can make a significant impact on our planet's health.</textarea>
+                </div>
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                    <button type="button" class="btn btn-secondary" onclick="closeEditProfile()">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Image Upload Modal -->
+    <div class="modal" id="imageUploadModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Upload Profile Picture</h3>
+                <button class="close-btn" onclick="closeImageUpload()">&times;</button>
+            </div>
+            <div>
+                <input type="file" id="imageInput" class="file-input" accept="image/*" onchange="previewImage(event)">
+                <label for="imageInput" class="file-input-label">Choose Image</label>
+                <div id="imagePreview" style="margin-top: 1rem; text-align: center;"></div>
+                <div class="form-buttons" style="margin-top: 1rem;">
+                    <button type="button" class="btn btn-primary" onclick="uploadImage()">Upload</button>
+                    <button type="button" class="btn btn-secondary" onclick="closeImageUpload()">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+ 
+    <script>
+        // Profile dropdown functionality
+        function toggleProfileDropdown() {
+            const dropdown = document.getElementById('profileDropdown');
+            dropdown.classList.toggle('show');
+        }
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(event) {
+            const profile = document.querySelector('.nav-profile');
+            const dropdown = document.getElementById('profileDropdown');
+            
+            if (!profile.contains(event.target)) {
+                dropdown.classList.remove('show');
+            }
+        });
+
+        // Edit Profile Modal
+        function openEditProfile() {
+            document.getElementById('editProfileModal').classList.add('show');
+            document.getElementById('profileDropdown').classList.remove('show');
+        }
+
+        function closeEditProfile() {
+            document.getElementById('editProfileModal').classList.remove('show');
+        }
+
+        // Image Upload Modal
+        function openImageUpload() {
+            document.getElementById('imageUploadModal').classList.add('show');
+        }
+
+        function closeImageUpload() {
+            document.getElementById('imageUploadModal').classList.remove('show');
+            document.getElementById('imagePreview').innerHTML = '';
+            document.getElementById('imageInput').value = '';
+        }
+
+        function previewImage(event) {
+            const file = event.target.files[0];
+            const preview = document.getElementById('imagePreview');
+            
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    preview.innerHTML = `<img src="${e.target.result}" style="max-width: 200px; max-height: 200px; border-radius: 50%; border: 3px solid #16a34a;">`;
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        function uploadImage() {
+            const fileInput = document.getElementById('imageInput');
+            const file = fileInput.files[0];
+            
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    // Update all profile images
+                    document.getElementById('profileAvatar').src = e.target.result;
+                    document.getElementById('navAvatar').src = e.target.result;
+                    
+                    // Close modal
+                    closeImageUpload();
+                    alert('Profile picture updated successfully!');
+                };
+                reader.readAsDataURL(file);
+            } else {
+                alert('Please select an image first.');
+            }
+        }
+
+        // Edit Profile Form Submission
+        document.getElementById('editProfileForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('editName').value;
+            const role = document.getElementById('editRole').value;
+            const location = document.getElementById('editLocation').value;
+            const email = document.getElementById('editEmail').value;
+            const phone = document.getElementById('editPhone').value;
+            const about = document.getElementById('editAbout').value;
+            
+            // Update profile information
+            document.getElementById('profileName').textContent = name;
+            document.getElementById('profileRole').textContent = role;
+            document.getElementById('profileLocation').textContent = location;
+            document.getElementById('profileEmail').textContent = email;
+            document.getElementById('profilePhone').textContent = phone;
+            document.getElementById('aboutText').textContent = about;
+            
+            // Update nav profile
+            document.querySelector('.nav-profile-name').textContent = name;
+            
+            // Close modal
+            closeEditProfile();
+            alert('Profile updated successfully!');
+        });
+
+        // Contact form handling
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I will get back to you soon.');
+        });
+
+        // Animate skill bars on page load
+        window.addEventListener('load', function() {
+            const skillBars = document.querySelectorAll('.skill-progress');
+            skillBars.forEach(bar => {
+                const width = bar.style.width;
+                bar.style.width = '0%';
+                setTimeout(() => {
+                    bar.style.width = width;
+                }, 500);
+            });
+        });
+
+        // Close modals with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeEditProfile();
+                closeImageUpload();
+            }
+        });
+    </script>
+     <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <h4 class="footer-title">EarthNest - Life on Land</h4>
+        <p class="footer-description">
+          EarthNest is a global non-profit conservation organization working
+          towards UN Sustainable Development Goal 15 - Life on Land. We want to
+          stop biodiversity loss, restore degraded ecosystems and promote better
+          land use practices together with communities around the world. We seek
+          to stop and reverse biodiversity loss, to protect terrestrial species
+          and their habitats through community engagement, science, and working
+          with the people. Our vision is where Earth is a flourishing sanctuary
+          for all land dwelling species to thrive in harmony with humanity.
+        </p>
+
+        <div class="footer-links">
+          <a href="content_ST1.html" class="footer-link"
+            >Forest Ecosystems & Biodiversity
+          </a>
+          <a href="content_ST2.html" class="footer-link"
+            >Wildlife Conservation</a
+          >
+          <a href="content_ST3.html" class="footer-link"
+            >Sustainable Land Use</a
+          >
+          <a href="content_ST4.html" class="footer-link"
+            >Climate Change & Ecosystems</a
+          >
+          <a href="pageEditor_ST4.html" class="footer-link">Page Editor</a>
+        </div>
+
+        <div class="social-icons">
+          <a href="https://web.facebook.com/profile.php?id=61577855264131"><i class="ri-facebook-circle-fill"></i></a>
+          <a href="https://www.instagram.com/earthnest_2025/"><i class="ri-instagram-fill"></i></a>
+          <a href="https://x.com/EarthNest298412"><i class="ri-twitter-x-line"></i></a>
+          <a href="https://www.linkedin.com/in/earth-nest-291678373/ "><i class="ri-linkedin-box-fill"></i></a>
+          <a href="mailto:earthnest2025@gmail.com "><i class="ri-mail-fill"></i></a>
+        </div>
+
+        <p class="footer-copyright">
+          © 2025 EarthNest. All rights reserved. | UN SDG 15: Life on Land
+          Conservation Initiative
+        </p>
+      </div>
+    </footer>
+</body>
+</html>
